@@ -23,8 +23,13 @@
 
 (require 'lsp-mode)
 (setq lsp-completion-enable t)
+(setq lsp-inline-completion-enable nil)
 (add-hook 'tsx-ts-mode-hook #'lsp)
 (add-hook 'ts-ls-mode-hook #'lsp)
+
+(which-key-mode)
+(add-hook 'c-mode-hook 'lsp)
+(add-hook 'c++-mode-hook 'lsp)
 
 (setq gc-cons-threshold (* 100 1024 1024)
       read-process-output-max (* 1024 1024)
@@ -49,8 +54,13 @@
 (add-to-list 'load-path "~/.emacs.local/")
 (require 'simpc-mode)
 
+(setq claude-code-ide-terminal-backend 'ghostel)
+
 (global-set-key (kbd "M-x") 'smex)
 (global-set-key (kbd "C-c C-c M-x") 'execute-extended-command)
+
+(global-set-key (kbd "C-x t") 'claude-code-ide-toggle)
+(global-set-key (kbd "C-x C-a") 'claude-code-ide)
 
 (require 'multiple-cursors)
 (global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)

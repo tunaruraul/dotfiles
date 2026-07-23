@@ -27,14 +27,14 @@
  '(inhibit-startup-screen t)
  '(lsp-headerline-breadcrumb-enable nil)
  '(package-selected-packages
-   '(claude-code-ide cmake-mode company dap-mode f ht lsp-mode lv magit
-		     multiple-cursors nord-theme popup smex spinner
-		     vterm))
+   '(claude-code-ide cmake-mode company dap-mode f ghostel ht lsp-mode lv
+		     magit multiple-cursors nord-theme popup smex
+		     spinner vterm))
  '(package-vc-selected-packages
    '((claude-code-ide :url
 		      "https://github.com/manzaltu/claude-code-ide.el")))
- '(warning-minimum-level :error)
- '(warning-minimum-log-level :debug))
+ '(warning-minimum-level :debug)
+ '(warning-minimum-log-level :error))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
